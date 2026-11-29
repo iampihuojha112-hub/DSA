@@ -1,7 +1,14 @@
 class Solution {
 public:
     int findKthPositive(vector<int>& arr, int k) {
-        int low=0;
+        for(int i=0;i<arr.size();i++){
+            if(arr[i]<=k) k++;
+            else return k;
+        }
+    return k;
+}};
+
+/*int low=0;
         int high=arr.size()-1;
         while(low<=high){
             int mid=(low+high)/2;
@@ -12,4 +19,4 @@ public:
         }
         return high+k+1;
     }
-};
+    */
