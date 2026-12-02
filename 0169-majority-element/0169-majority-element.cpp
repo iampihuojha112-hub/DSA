@@ -12,7 +12,7 @@ public:
             else if(nums[i]==el) cnt++;
             else cnt--;
         }
-       /* int cnt1=0;
+       /* int cnt1=0;                     //verify the element.This verification is useful when the problem does not guarantee that a majority element exists.
         for(int i=0;i<n;i++){
             if (nums[i]==el) cnt1++;
         }
