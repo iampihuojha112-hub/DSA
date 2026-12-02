@@ -12,13 +12,13 @@ public:
             else if(nums[i]==el) cnt++;
             else cnt--;
         }
-        int cnt1=0;
+       /* int cnt1=0;
         for(int i=0;i<n;i++){
             if (nums[i]==el) cnt1++;
         }
         if(cnt1>n/2) return el;
-
-    return -1;
+*/
+    return el;
            
     }
   
